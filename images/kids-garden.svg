@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="children gardening">
+<rect width="800" height="560" fill="#E4ECD8"/>
+<circle cx="130" cy="95" r="48" fill="#E3A72F"/>
+<rect y="300" width="800" height="260" fill="#8A6A45"/>
+<g stroke="#6B4F30" stroke-width="5"><path d="M0 360 H800 M0 430 H800 M0 500 H800"/></g>
+<g fill="#2F6B4F"><path d="M80 360 q-22 -40 0 -62 q22 22 0 62z"/><path d="M200 360 q-22 -40 0 -62 q22 22 0 62z"/><path d="M320 360 q-22 -40 0 -62 q22 22 0 62z"/><path d="M440 360 q-22 -40 0 -62 q22 22 0 62z"/><path d="M560 360 q-22 -40 0 -62 q22 22 0 62z"/><path d="M700 360 q-22 -40 0 -62 q22 22 0 62z"/>
+<path d="M120 430 q-22 -40 0 -62 q22 22 0 62z"/><path d="M260 430 q-22 -40 0 -62 q22 22 0 62z"/><path d="M400 430 q-22 -40 0 -62 q22 22 0 62z"/><path d="M520 430 q-22 -40 0 -62 q22 22 0 62z"/><path d="M660 430 q-22 -40 0 -62 q22 22 0 62z"/></g>
+<g><rect x="262" y="372" width="56" height="96" rx="22" fill="#C9663A"/><circle cx="290" cy="340" r="26" fill="#F0C9A0"/><path d="M262 336 q28 -34 56 0 v-6 q-28 -30 -56 0z" fill="#1B2620"/><rect x="266" y="468" width="16" height="50" rx="6" fill="#1F4D3A"/><rect x="298" y="468" width="16" height="50" rx="6" fill="#1F4D3A"/></g>
+<g><rect x="472" y="388" width="50" height="86" rx="20" fill="#E3A72F"/><circle cx="497" cy="360" r="23" fill="#F0C9A0"/><path d="M474 356 q23 -30 46 0 v-5 q-23 -26 -46 0z" fill="#6B2E1C"/><rect x="476" y="474" width="14" height="44" rx="6" fill="#1F4D3A"/><rect x="504" y="474" width="14" height="44" rx="6" fill="#1F4D3A"/></g>
+<path d="M318 410 L400 440" stroke="#F0C9A0" stroke-width="10" stroke-linecap="round"/>
+<g><rect x="380" y="420" width="62" height="42" rx="8" fill="#5C7A8C"/><path d="M442 430 L486 408" stroke="#5C7A8C" stroke-width="8" stroke-linecap="round"/></g>
+<g fill="#7FB3D5"><circle cx="500" cy="420" r="4"/><circle cx="512" cy="436" r="4"/><circle cx="498" cy="448" r="4"/></g>
+</svg>
