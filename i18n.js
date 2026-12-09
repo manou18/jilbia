@@ -7,7 +7,7 @@ const I18N = {
     _desc: 'جيل بيا: حاضنة أجيال في جيجل تجمع الأطفال والمسنين في مزرعة نموذجية.',
     menu_aria: 'القائمة',
     hero_alt: 'أطفال يسقون مزروعات في المزرعة',
-    g1_alt: 'المزرعة والحيوانات', g2_alt: 'أطفال في البستان', g3_alt: 'جدّ يعلّم طفلًا حرفة النسج', g4_alt: 'السوق الأسبوعي',
+    g1_alt: 'المزرعة والحيوانات', g2_alt: 'أطفال في البستان', g3_alt: 'جدّ يعلّم طفلًا صناعة الفخّار', g4_alt: 'السوق الأسبوعي',
     wa_aria: 'راسلنا على واتساب', wa_label: 'واتساب',
     wa_hello: 'السلام عليكم، أريد معلومات عن جيل بيا.',
     msg_title: 'طلب تسجيل جديد في جيل بيا',
@@ -24,7 +24,7 @@ const I18N = {
     _desc: 'Jil Bia : une pouponnière-crèche des générations à Jijel, qui réunit enfants et personnes âgées dans une ferme modèle.',
     menu_aria: 'Menu',
     hero_alt: 'Des enfants arrosent les cultures à la ferme',
-    g1_alt: 'La ferme et ses animaux', g2_alt: 'Des enfants au potager', g3_alt: 'Un grand-père apprend le tissage à un enfant', g4_alt: 'Le marché hebdomadaire',
+    g1_alt: 'La ferme et ses animaux', g2_alt: 'Des enfants au potager', g3_alt: 'Un grand-père apprend la poterie à un enfant', g4_alt: 'Le marché hebdomadaire',
     wa_aria: 'Écrivez-nous sur WhatsApp', wa_label: 'WhatsApp',
     wa_hello: 'Bonjour, je souhaite des informations sur Jil Bia.',
     msg_title: "Nouvelle demande d'inscription à Jil Bia",
@@ -87,8 +87,7 @@ const I18N = {
     health_cta: 'Prendre rendez-vous',
 
     gal_h2: 'La vie à Jil Bia',
-    gal_p: 'Ces illustrations sont provisoires. Remplacez-les par de vraies photos de la ferme en gardant les mêmes noms de fichiers.',
-    g1_c: 'La ferme et ses animaux', g2_c: 'Des enfants au potager', g3_c: 'Un grand-père apprend le tissage à un enfant', g4_c: 'Le marché hebdomadaire',
+    g1_c: 'La ferme et ses animaux', g2_c: 'Des enfants au potager', g3_c: 'Un grand-père apprend la poterie à un enfant', g4_c: 'Le marché hebdomadaire',
 
     price_h2: 'Abonnements mensuels proposés',
     price_note: 'Prix en dinars algériens, proposés et ajustables à l’ouverture.',
@@ -124,7 +123,7 @@ const I18N = {
     _desc: 'Jil Bia: a generations incubator in Jijel that brings children and elders together on a model farm.',
     menu_aria: 'Menu',
     hero_alt: 'Children watering crops on the farm',
-    g1_alt: 'The farm and its animals', g2_alt: 'Children in the garden', g3_alt: 'A grandfather teaching a child to weave', g4_alt: 'The weekly market',
+    g1_alt: 'The farm and its animals', g2_alt: 'Children in the garden', g3_alt: 'A grandfather teaching a child pottery', g4_alt: 'The weekly market',
     wa_aria: 'Message us on WhatsApp', wa_label: 'WhatsApp',
     wa_hello: 'Hello, I would like information about Jil Bia.',
     msg_title: 'New registration request for Jil Bia',
@@ -187,8 +186,7 @@ const I18N = {
     health_cta: 'Book an appointment',
 
     gal_h2: 'Life at Jil Bia',
-    gal_p: 'These illustrations are placeholders. Replace them with real photos of the farm using the same file names.',
-    g1_c: 'The farm and its animals', g2_c: 'Children in the garden', g3_c: 'A grandfather teaching a child to weave', g4_c: 'The weekly market',
+    g1_c: 'The farm and its animals', g2_c: 'Children in the garden', g3_c: 'A grandfather teaching a child pottery', g4_c: 'The weekly market',
 
     price_h2: 'Proposed monthly subscriptions',
     price_note: 'Prices in Algerian dinars, proposed and adjustable at opening.',
